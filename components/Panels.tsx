@@ -107,7 +107,7 @@ export function EmailPanel({
                   {m.from.replace(/<.*>/, "").trim()}
                 </p>
                 {m.unread && (
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent shadow-[0_0_6px_#22d3ee]" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent shadow-[0_0_6px_#fb923c]" />
                 )}
               </div>
               <p className="mt-0.5 truncate text-sm text-slate-100">

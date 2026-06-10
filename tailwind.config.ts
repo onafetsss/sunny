@@ -9,12 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        void: "#04060d",
-        panel: "rgba(10, 16, 30, 0.55)",
-        line: "rgba(94, 234, 212, 0.12)",
-        glow: "#5eead4",
-        accent: "#22d3ee",
-        hot: "#a78bfa",
+        void: "#0b0603",
+        panel: "rgba(30, 18, 8, 0.55)",
+        line: "rgba(251, 191, 36, 0.14)",
+        glow: "#fbbf24",
+        accent: "#fb923c",
+        hot: "#fde047",
       },
       fontFamily: {
         display: ["var(--font-display)", "system-ui", "sans-serif"],

@@ -7,18 +7,18 @@
 }
 
 body {
-  background: #04060d;
+  background: #0b0603;
   overflow: hidden;
 }
 
-/* deep-space backdrop */
+/* warm dawn backdrop */
 .backdrop {
   position: fixed;
   inset: 0;
   background:
-    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(34, 211, 238, 0.07), transparent 60%),
-    radial-gradient(ellipse 60% 50% at 80% 80%, rgba(167, 139, 250, 0.05), transparent 60%),
-    #04060d;
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(251, 146, 60, 0.09), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 80% 80%, rgba(253, 224, 71, 0.05), transparent 60%),
+    #0b0603;
 }
 
 .backdrop::before {
@@ -26,8 +26,8 @@ body {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(94, 234, 212, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(94, 234, 212, 0.025) 1px, transparent 1px);
+    linear-gradient(rgba(251, 191, 36, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(251, 191, 36, 0.03) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 30%, transparent 75%);
 }
@@ -40,7 +40,7 @@ body {
   background: linear-gradient(
     to bottom,
     transparent,
-    rgba(94, 234, 212, 0.025),
+    rgba(251, 191, 36, 0.03),
     transparent
   );
   pointer-events: none;
@@ -48,13 +48,13 @@ body {
 
 @layer components {
   .panel {
-    @apply rounded-xl border border-line bg-panel shadow-[0_0_40px_rgba(34,211,238,0.06)] backdrop-blur-xl;
+    @apply rounded-xl border border-line bg-panel shadow-[0_0_40px_rgba(251,146,60,0.07)] backdrop-blur-xl;
   }
   .card {
     @apply rounded-lg border border-white/5 bg-white/[0.03] px-3 py-2.5 transition hover:border-line;
   }
   .hud-button {
-    @apply rounded-full border border-line bg-panel px-6 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-glow backdrop-blur-xl transition hover:border-glow/40 hover:shadow-[0_0_24px_rgba(94,234,212,0.25)];
+    @apply rounded-full border border-line bg-panel px-6 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-glow backdrop-blur-xl transition hover:border-glow/40 hover:shadow-[0_0_24px_rgba(251,191,36,0.3)];
   }
 }
 
@@ -62,7 +62,7 @@ body {
   width: 4px;
 }
 .custom-scroll::-webkit-scrollbar-thumb {
-  background: rgba(94, 234, 212, 0.2);
+  background: rgba(251, 191, 36, 0.25);
   border-radius: 2px;
 }
 .custom-scroll::-webkit-scrollbar-track {

@@ -13,7 +13,7 @@ const mono = JetBrains_Mono({
   variable: "--font-mono",
 });
 
-const NAME = process.env.NEXT_PUBLIC_ASSISTANT_NAME ?? "AURA";
+const NAME = process.env.NEXT_PUBLIC_ASSISTANT_NAME ?? "SUNNY";
 
 export const metadata: Metadata = {
   title: `${NAME} — Voice Assistant`,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#04060d",
+  themeColor: "#0b0603",
 };
 
 export default function RootLayout({

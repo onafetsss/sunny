@@ -22,10 +22,10 @@ interface Particle {
 }
 
 const COLORS: Record<OrbState, { core: string; rgb: [number, number, number] }> = {
-  idle: { core: "rgba(94, 234, 212, 0.55)", rgb: [94, 234, 212] },
-  connecting: { core: "rgba(250, 204, 21, 0.6)", rgb: [250, 204, 21] },
-  listening: { core: "rgba(34, 211, 238, 0.7)", rgb: [34, 211, 238] },
-  speaking: { core: "rgba(167, 139, 250, 0.8)", rgb: [167, 139, 250] },
+  idle: { core: "rgba(251, 191, 36, 0.55)", rgb: [251, 191, 36] },
+  connecting: { core: "rgba(253, 230, 138, 0.6)", rgb: [253, 230, 138] },
+  listening: { core: "rgba(250, 204, 21, 0.7)", rgb: [250, 204, 21] },
+  speaking: { core: "rgba(249, 115, 22, 0.85)", rgb: [251, 146, 60] },
 };
 
 export default function Orb({ state, getLevel, size = 520 }: OrbProps) {

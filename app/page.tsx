@@ -12,7 +12,7 @@ import {
   PANEL_TABS,
 } from "@/components/Panels";
 
-const NAME = process.env.NEXT_PUBLIC_ASSISTANT_NAME ?? "AURA";
+const NAME = process.env.NEXT_PUBLIC_ASSISTANT_NAME ?? "SUNNY";
 
 export default function Home() {
   const { data: session, status: authStatus } = useSession();
@@ -57,7 +57,7 @@ export default function Home() {
           <span
             className={`h-2 w-2 rounded-full transition-colors ${
               connected
-                ? "bg-glow shadow-[0_0_10px_#5eead4]"
+                ? "bg-glow shadow-[0_0_10px_#fbbf24]"
                 : "bg-slate-600"
             }`}
           />
@@ -153,7 +153,7 @@ export default function Home() {
             title={t.label}
             className={`flex h-10 w-10 items-center justify-center rounded-lg border backdrop-blur-xl transition ${
               jarvis.activePanel === t.kind
-                ? "border-glow/40 bg-panel text-glow shadow-[0_0_18px_rgba(94,234,212,0.25)]"
+                ? "border-glow/40 bg-panel text-glow shadow-[0_0_18px_rgba(251,191,36,0.3)]"
                 : "border-line bg-panel text-slate-500 hover:text-slate-300"
             }`}
           >

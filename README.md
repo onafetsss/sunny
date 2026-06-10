@@ -1,4 +1,4 @@
-# AURA — a JARVIS-style voice assistant
+# SUNNY — a JARVIS-style voice assistant
 
 A voice-first, visual AI assistant you can talk to from any room — on a laptop,
 wall-mounted tablet or phone. Powered by **ElevenLabs Conversational AI**
@@ -12,8 +12,8 @@ for calendar and email.
 - ✎ *"Take a note: the gate code is 4417"* / *"Read my notes back"*
 - ◎ *"Research the best CRM for a 5-person team"* — spoken summary + sources on screen
 
-A live particle orb breathes with the agent's voice; calendar, inbox, notes and
-research results render in glassy HUD panels beside it.
+A live sun-like particle orb glows and flares with the agent's voice; calendar,
+inbox, notes and research results render in warm glassy HUD panels beside it.
 
 ---
 
@@ -90,7 +90,7 @@ Everything above is **your** one-time setup. The client's experience:
 
 1. Open the URL.
 2. Click **Sign in with Google**.
-3. Click **Wake AURA** and talk.
+3. Click **Wake SUNNY** and talk.
 
 Rename the assistant per client with `NEXT_PUBLIC_ASSISTANT_NAME`; change the
 voice with `ELEVENLABS_VOICE_ID` (re-run `setup:agent` or change it in the
